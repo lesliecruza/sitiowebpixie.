@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portafolio Académico - 6° Semestre</title>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Menú de Materias</title>
+    <style>
+        /* Estilo para la barra de navegación */
+        nav {
+            background-color: #800000; /* Fondo color guindo [3] */
+            padding: 15px;
+            display: flex;
+            justify-content: space-around; /* Distribuye los enlaces [5] */
+        }
+
+        /* Estilo para los enlaces (letras) */
+        nav a {
+            color: #FFFFFF; /* Letras blancas [4] */
+            text-decoration: none; /* Elimina el subrayado por defecto [6] */
+            font-weight: bold;
+            font-family: sans-serif;
+        }
+
+        /* Cambio visual al pasar el cursor (opcional) */
+        nav a:hover {
+            color: #FFD700; /* Cambia a dorado al pasar el mouse [3] */
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="materia1.html">psicologia</a>
+        <a href="materia2.html">Organismos</a>
+        <a href="materia3.html">comunicacion</a>
+        <a href="materia4.html">historia</a>
+        <a href="materia5.html">tics</a>
+        <a href="editores.html">Editores</a>
+    </nav>
+
+</body>
+</html>
+</head>
+<body>
+
+<style>
+
+:root{
+--bg:#f2f4f7;
+--card:#ffffff;
+--text:#1e272e;
+--psicologia:#6c5ce7;
+--organismos:#27ae60;
+--comunicacion:#e74c3c;
+--historia:#2980b9;
+--tics:#f39c12;
+--editores-color:#2d3436;
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+}
+
+nav{
+background:#2d3436;
+color:white;
+padding:18px;
+text-align:center;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.main-container{
+max-width:1200px;
+margin:auto;
+padding:30px;
+}
+
+.grid-materias{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+margin-bottom:80px;
+}
+
+.materia-link{
+text-decoration:none;
+color:inherit;
+}
+
+.materia-btn{
+background:var(--card);
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+border-bottom:8px solid var(--materia-color);
+height: 100%;
+display: flex;
+flex-direction: column;
+}
+
+.materia-btn:hover{
+transform:translateY(-8px);
+}
+
+.img-container{
+height:170px;
+background:#ddd;
+display: flex;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+}
+
+.img-container img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.icon-placeholder{
+font-size: 50px;
+}
+
+.materia-info{
+padding:20px;
+text-align:center;
+flex-grow: 1;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+.profesor-box{
+display:flex;
+align-items:center;
+gap:10px;
+background:#f5f5f5;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+}
+
+.profesor-box img{
+width:45px;
+height:45px;
+border-radius:50%;
+object-fit:cover;
+background:#ddd;
+}
+
+.prof-text span{
+font-size:12px;
+color:#666;
+display: block;
+}
+
+.seccion-temario{
+background:white;
+padding:40px;
+border-radius:15px;
+margin-bottom:40px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+max-width:800px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.tema{
+padding:15px;
+margin:10px 0;
+border-radius:8px;
+background:#f5f5f5;
+border-left:5px solid;
+}
+
+.psicologia-sec{border-top:10px solid var(--psicologia)}
+.psicologia-sec .tema{border-color:var(--psicologia)}
+
+.organismos-sec{border-top:10px solid var(--organismos)}
+.organismos-sec .tema{border-color:var(--organismos)}
+
+.comunicacion-sec{border-top:10px solid var(--comunicacion)}
+.comunicacion-sec .tema{border-color:var(--comunicacion)}
+
+.historia-sec{border-top:10px solid var(--historia)}
+.historia-sec .tema{border-color:var(--historia)}
+
+.tics-sec{border-top:10px solid var(--tics)}
+.tics-sec .tema{border-color:var(--tics)}
+
+.btn-back{
+display:inline-block;
+margin-top:20px;
+background:#eee;
+padding:10px 20px;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+color: var(--text);
+transition: 0.2s;
+}
+
+.btn-back:hover{
+background:#ddd;
+}
+
+.editores-sec{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-top:60px;
+text-align: center;
+}
+
+.grid-editores{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:25px;
+margin-top:30px;
+text-align:center;
+}
+
+.editor-card img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+background:#ddd;
+border: 3px solid #eee;
+}
+
+.editor-card p{
+margin-top:10px;
+font-weight:600;
+font-size:14px;
+}
+
+footer{
+margin-top:50px;
+padding-bottom: 30px;
+text-align:center;
+color:#777;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+PORTAFOLIO ACADÉMICO — 6° SEMESTRE
+</nav>
+
+<div class="main-container">
+
+    <div class="grid-materias">
+
+        <a href="#psicologia" class="materia-link">
+            <div class="materia-btn" style="--materia-color:var(--psicologia)">
+                <div class="img-container"><img src="psicologia.jpg" alt="Psicología"></div>
+                <div class="materia-info">
+                    <h3>Psicología II</h3>
+                    <div class="profesor-box">
+                        <img src="prof-psicologia.jpg">
+                        <div class="prof-text">
+                            <span>Docente</span>
+                            <strong>Bertha Gabriela Piña</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <a href="#organismos" class="materia-link">
+            <div class="materia-btn" style="--materia-color:var(--organismos)">
+                <div class="img-container"><img src="organismos.jpg" alt="Organismos"></div>
+                <div class="materia-info">
+                    <h3>Organismos: Estructuras</h3>
+                    <div class="profesor-box">
+                        <img src="prof-organismos.jpg">
+                        <div class="prof-text">
+                            <span>Docente</span>
+                            <strong>Nicolas Norberto Solorzano</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <a href="#comunicacion" class="materia-link">
+            <div class="materia-btn" style="--materia-color:var(--comunicacion)">
+                <div class="img-container"><img src="comunicacion.jpg" alt="Comunicación"></div>
+                <div class="materia-info">
+                    <h3>Comunicación y Sociedad II</h3>
+                    <div class="profesor-box">
+                        <img src="prof-comunicacion.jpg">
+                        <div class="prof-text">
+                            <span>Docente</span>
+                            <strong>Luis Angel Casso</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <a href="#historia" class="materia-link">
+            <div class="materia-btn" style="--materia-color:var(--historia)">
+                <div class="img-container"><img src="historia.jpg" alt="Historia"></div>
+                <div class="materia-info">
+                    <h3>Conciencia Histórica III</h3>
+                    <div class="profesor-box">
+                        <img src="prof-historia.jpg">
+                        <div class="prof-text">
+                            <span>Docente</span>
+                            <strong>Sergio Jovani Martinez</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <a href="#tics" class="materia-link">
+            <div class="materia-btn" style="--materia-color:var(--tics)">
+                <div class="img-container"><img src="tics.jpg" alt="TICs"></div>
+                <div class="materia-info">
+                    <h3>TICs 4: Diseño Digital</h3>
+                    <div class="profesor-box">
+                        <img src="prof-tics.jpg">
+                        <div class="prof-text">
+                            <span>Docente</span>
+                            <strong>Enrique Garcia De la Rosa</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <a href="#editores" class="materia-link">
+            <div class="materia-btn" style="--materia-color:var(--editores-color)">
+                <div class="img-container">
+                    <span class="icon-placeholder">✏️</span>
+                </div>
+                <div class="materia-info">
+                    <h3>Editores del Portafolio</h3>
+                    <div class="profesor-box">
+                        <div class="prof-text" style="text-align: center; width: 100%;">
+                            <span>Sección de</span>
+                            <strong>Créditos y Autores</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+    </div>
+
